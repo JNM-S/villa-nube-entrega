@@ -15,5 +15,5 @@ spec:
               value: "90"
             # La versión 1.1.0 necesita esta variable para quedar lista (Clase 6).
             # Para usarla en este entorno, quita el # de las dos líneas siguientes:
-            # - name: CANAL_ATENCION
-            #   value: "ventanilla-virtual"
+            - name: CANAL_ATENCION
+              value: "ventanilla-virtual"
